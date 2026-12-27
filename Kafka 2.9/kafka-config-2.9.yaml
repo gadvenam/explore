@@ -1,8 +1,4 @@
-# For DEV Cluster have 3 environments (DEV, SIT, UAT) , each environment having 3 dedicated worker nodes, having all workloads including Application Microservices, Kafka, Gemfire etc.
-# DEV ENV ---> Namespace: dev-kafka
-# SIT ENV ---> Namespace: sit-kafka
-# UAT ENV ---> Namespace: uat-kafka
-# namespace may have environment labels like DVE,SIT,UAT with node selector for scheduling pods on specific nodes.
+
 
 # For preprod/prod environment, we have 3 dedicated worker nodes for Kafka brokers and 3 dedicated worker nodes for Kafka controllers,no application pods on these nodes.
 # Create node labels/taints  for scheduling kafka brokers and controllers on specific nodes 
